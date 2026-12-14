@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#101218" />
+  <rect
+    x="19"
+    y="11"
+    width="26"
+    height="42"
+    rx="8"
+    fill="url(#portalGlow)"
+    fill-opacity="0.22"
+    stroke="#FFFFFF"
+    stroke-opacity="0.92"
+    stroke-width="2"
+  />
+  <rect
+    x="16"
+    y="8"
+    width="32"
+    height="48"
+    rx="11"
+    stroke="#FFFFFF"
+    stroke-opacity="0.24"
+    stroke-width="2.5"
+  />
+  <defs>
+    <radialGradient id="portalGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(32 32) rotate(90) scale(22 14)">
+      <stop stop-color="#FFFFFF" />
+      <stop offset="1" stop-color="#9BE3C1" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+</svg>
